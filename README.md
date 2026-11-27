@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%"/>
+<picture><img src="header.svg" width="100%"/></picture>
 
 [![XDA Thread](https://img.shields.io/badge/XDA-PixelOS%20c2s-EA7100?style=for-the-badge&logo=xdadevelopers&logoColor=white)](https://xdaforums.com/t/rom-aosp-17-unofficial-pixelos-17-for-galaxy-note-20-ultra-5g-c2s-november-2026-security-patch.4809933/)
 [![SourceForge](https://img.shields.io/badge/SourceForge-Downloads-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/projects/pixelos-c2s/)
@@ -62,19 +62,19 @@ My portfolio site. HTML, CSS, JS and way too many animations.
 
 <div align="center">
 
-![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=flat-square&logo=cachyos&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-00A4CC?style=flat-square&logo=hyprland&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
-![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white)
-![Void Linux](https://img.shields.io/badge/Void-47841F?style=flat-square&logo=voidlinux&logoColor=white)
-![Android](https://img.shields.io/badge/AOSP-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+[![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=flat-square&logo=cachyos&logoColor=white)](https://cachyos.org)
+[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)](https://archlinux.org)
+[![Hyprland](https://img.shields.io/badge/Hyprland-00A4CC?style=flat-square&logo=hyprland&logoColor=white)](https://hyprland.org)
+[![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)](https://fedoraproject.org)
+[![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white)](https://nixos.org)
+[![Void Linux](https://img.shields.io/badge/Void-47841F?style=flat-square&logo=voidlinux&logoColor=white)](https://voidlinux.org)
+[![AOSP](https://img.shields.io/badge/AOSP-3DDC84?style=flat-square&logo=android&logoColor=white)](https://source.android.com)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
+[![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
 </div>
 
@@ -98,7 +98,7 @@ Somewhere along the way I went from flashing custom ROMs on my Note20 Ultra to b
 <br/>
 I once spent hours digging through <code>/usr/share/libvirt/</code> just to find a hidden screenshot of the original WorldWideWeb browser. Linux has a way of making you curious.
 <h3>Also, I use CachyOS btw.</h3>
-<img src="cachyos-btw.jpg" width="280"/>
+<picture><img src="cachyos-btw.jpg" width="280"/></picture>
 </details>
 
 ---
@@ -109,13 +109,13 @@ I once spent hours digging through <code>/usr/share/libvirt/</code> just to find
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=BlazePixel76&theme=radical&hide_border=true)](https://github.com/BlazePixel76)
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazePixel76&layout=compact&theme=radical&hide_border=true" height="165"/>
+<picture><img src="https://github-readme-streak-stats.herokuapp.com/?user=BlazePixel76&theme=radical&hide_border=true"/></picture>
+<picture><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazePixel76&layout=compact&theme=radical&hide_border=true" height="165"/></picture>
 
-![Snake](https://raw.githubusercontent.com/BlazePixel76/BlazePixel76/output/github-snake-dark.svg)
+<picture><img src="https://raw.githubusercontent.com/BlazePixel76/BlazePixel76/output/github-snake-dark.svg"/></picture>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c94f7c,100:1a1b26&height=100&section=footer" width="100%"/>
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:c94f7c,100:1a1b26&height=100&section=footer" width="100%"/></picture>
 
 </div>

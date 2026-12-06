@@ -2,8 +2,6 @@
 
 <picture><img src="header.svg" width="100%"/></picture>
 
-[![XDA Thread](https://img.shields.io/badge/XDA-PixelOS%20c2s-EA7100?style=for-the-badge&logo=xdadevelopers&logoColor=white)](https://xdaforums.com/t/rom-aosp-17-unofficial-pixelos-17-for-galaxy-note-20-ultra-5g-c2s-november-2026-security-patch.4809933/)
-[![SourceForge](https://img.shields.io/badge/SourceForge-Downloads-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/projects/pixelos-c2s/)
 [![Website](https://img.shields.io/badge/Website-BlazeWebsite-c94f7c?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://blazepixel76.github.io/BlazeWebsite/)
 
 </div>
@@ -16,9 +14,8 @@
  blazepixel@linux
  ─────────────────────────────
  OS       CachyOS
- Phone    Galaxy Note20 Ultra 5G
- ROM      PixelOS 17
- Kernel   BakaKrnl
+ Phone    iPhone 14 Pro Max
+ Retired  Galaxy Note20 Ultra 5G (RIP USB port)
 ```
 
 ---
@@ -30,13 +27,15 @@
 <td width="50%" valign="top">
 
 **[PixelOS for Note20 Ultra 5G](https://github.com/BlazePixel76/pixelos-c2s-manifest)**<br/>
-Unofficial PixelOS (Android 17) for the SM-N986B. Monthly security patches, signed builds, my own fixes on top.
+Unofficial PixelOS (Android 17) for the SM-N986B / SM-N985F. Signed builds, my own fixes on top.<br/>
+<sub>📦 Archived, my N20U died. Last build: 20261128.</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **[BakaKrnl](https://github.com/BlazePixel76/BakaKrnl-c2s)**<br/>
-Kernel for the Note20 Ultra 5G with root via ReSukiSU. Repacked for every ROM release.
+Kernel for the Note20 Ultra with root via ReSukiSU, plus a SuSFS beta.<br/>
+<sub>📦 Archived, last release: v1.1.0.</sub>
 
 </td>
 </tr>
@@ -82,8 +81,8 @@ My portfolio site. HTML, CSS, JS and way too many animations.
 
 ### Right now
 
-- Building PixelOS c2s every month and working towards official
-- Fixing small things in Settings nobody asked me to fix
+- Taking a break from Android dev, PixelOS c2s and BakaKrnl are archived since my Note20 Ultra's USB port died
+- Still tinkering with Linux and my website
 
 ---
 
@@ -91,7 +90,7 @@ My portfolio site. HTML, CSS, JS and way too many animations.
 
 Linux Mint wouldn't boot on my hardware, so I tried Lubuntu. A week later I was distro hopping through Fedora, Arch, Void and NixOS. Fedora was home for a long time (that's where fNvidiaSBSign came from), and now I'm on CachyOS with Hyprland (Larpinator 3000).
 
-Somewhere along the way I went from flashing custom ROMs on my Note20 Ultra to building my own. I've been doing web development since I was 12 too.
+Somewhere along the way I went from flashing custom ROMs on my Note20 Ultra to building my own, until its USB port gave up. I've been doing web development since I was 12 too.
 
 <details>
 <summary><b>Fun fact</b></summary>
